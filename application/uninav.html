@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<!-- 
+Ye line browser ko batati hai:
+"Is file me HTML5 use ho rahi hai"
+HAR HTML FILE me sabse upar hoti hai
+-->
+
+<html lang="en">
+<!-- 
+<html> = poori website ka wrapper
+lang="en" = website English language me hai
+-->
+
+<head>
+<!-- 
+<head> me wo cheezein hoti hain
+jo user ko dikhti nahi,
+par browser ke liye important hoti hain
+-->
+
+
+<!-- <meta charset="UTF-8">
+UTF-8 = sab language + emoji support
+Agar ye na ho to text bigad sakta hai
+-->
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- 
+Mobile responsive banane ke liye
+Website mobile screen ke size ke hisaab se fit hogi
+-->
+
+<title>Smart University Assistant</title>
+<!-- 
+Browser tab ka naam
+-->
+
+<link rel="stylesheet" href="css/style.css">
+<!-- 
+<link rel="stylesheet" href="css/style.css">
+CSS file connect ho rahi hai
+CSS = design, color, layout
+-->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<!-- 
+Browser ko pehle hi bol rahe hain:
+"Google Fonts se connect hone wale hain"
+Speed badh jaati hai
+-->
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!-- 
+Google se "Inter" font laa rahe hain
+400,500,600,700 = font ki motai (normal to bold)
+-->
+
+
+<!-- 
+
+<script src="https://unpkg.com/feather-icons"></script>
+Feather Icons library load ho rahi hai
+Icons (home, bell, user) ke liye
+-->
+
+</head>
+<!-- HEAD SECTION END -->
+
+<body>
+<!-- 
+<body me wo sab hota hai
+jo user screen par dekhta hai
+-->
+
+<div class="app-shell">
+<!-- 
+Pure app ka outer container
+Background aur center layout ke liye
+-->
+
+    <div class="phone-frame">
+    <!-- 
+    Mobile phone jaisa frame
+    Website ko app jaisa look deta hai
+    -->
+
+        <div id="app"></div>
+        <!-- 
+        SABSE IMPORTANT DIV 🔥
+        JavaScript yahin content dalegi
+        Screens, pages, map, blocks sab yahin aayenge
+        -->
+
+    </div>
+</div>
+
+<script src="js/app.js"></script>
+<!-- 
+Main JavaScript file
+App ka dimaag
+Navigation, logic, screens
+-->
+
+<script>
+  feather.replace()
+</script>
+<!-- 
+Feather icons ko activate karta hai
+Agar ye na ho to icons dikhenge nahi
+-->
+
+</body>
+</html>
